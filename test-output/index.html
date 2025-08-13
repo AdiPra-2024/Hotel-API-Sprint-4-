@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>
+    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite, 3 failed tests</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-Hotel_API_Suite" class="navigator-link">
+              <span class="suite-name border-failed">Hotel API Suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-Hotel_API_Suite" class="navigator-link ">
+                    <span>C:\Users\stepa\Dropbox\PC\Downloads\Sprint 4\Sprint 4\HotelApiRestAssured_Group6\HotelApiRestAssured_Group6\testng.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-Hotel_API_Suite" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-Hotel_API_Suite" class="navigator-link ">
+                    <span>0 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-Hotel_API_Suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-Hotel_API_Suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-Hotel_API_Suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-Hotel_API_Suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">10 methods, 3 failed,   7 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-Hotel_API_Suite" class="hide-methods failed suite-Hotel_API_Suite"> (hide)</a> <!-- hide-methods failed suite-Hotel_API_Suite -->
+                      <a href="#" panel-name="suite-Hotel_API_Suite" class="show-methods failed suite-Hotel_API_Suite"> (show)</a> <!-- show-methods failed suite-Hotel_API_Suite -->
+                    </span>
+                    <div class="method-list-content failed suite-Hotel_API_Suite">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hotel_API_Suite" title="tests.DeleteUserTest" class="method navigator-link" hash-for-method="deleteUserByInvalidIdTest">deleteUserByInvalidIdTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hotel_API_Suite" title="tests.UpdateUserTest" class="method navigator-link" hash-for-method="updateUserNumberTest_invalidUser">updateUserNumberTest_invalidUser</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hotel_API_Suite" title="tests.ViewUserTests" class="method navigator-link" hash-for-method="viewUserByInvalidIdTest">viewUserByInvalidIdTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-Hotel_API_Suite -->
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-Hotel_API_Suite" class="hide-methods passed suite-Hotel_API_Suite"> (hide)</a> <!-- hide-methods passed suite-Hotel_API_Suite -->
+                      <a href="#" panel-name="suite-Hotel_API_Suite" class="show-methods passed suite-Hotel_API_Suite"> (show)</a> <!-- show-methods passed suite-Hotel_API_Suite -->
+                    </span>
+                    <div class="method-list-content passed suite-Hotel_API_Suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hotel_API_Suite" title="tests.AddUserTest" class="method navigator-link" hash-for-method="addUserTest">addUserTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hotel_API_Suite" title="tests.DeleteUserTest" class="method navigator-link" hash-for-method="deleteUserByIdTest">deleteUserByIdTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hotel_API_Suite" title="tests.AuthTests" class="method navigator-link" hash-for-method="getAuthTokenTest">getAuthTokenTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hotel_API_Suite" title="tests.UpdateUserTest" class="method navigator-link" hash-for-method="updateUserNumberTest_validUser">updateUserNumberTest_validUser</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hotel_API_Suite" title="tests.ViewUserTests" class="method navigator-link" hash-for-method="viewUserByGenderTest">viewUserByGenderTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hotel_API_Suite" title="tests.ViewUserTests" class="method navigator-link" hash-for-method="viewUserByIdTest">viewUserByIdTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hotel_API_Suite" title="tests.ViewUserTests" class="method navigator-link" hash-for-method="viewUserListTest">viewUserListTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-Hotel_API_Suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-Hotel_API_Suite" class="panel Hotel_API_Suite">
+          <div class="suite-Hotel_API_Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">tests.ViewUserTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="viewUserByInvalidIdTest">
+                  </a> <!-- viewUserByInvalidIdTest -->
+                  <span class="method-name">viewUserByInvalidIdTest</span>
+                  <div class="stack-trace">java.lang.RuntimeException: Failed to read testdata/viewUserByInvalidId.json
+	at utils.PayloadBuilder.loadJsonAsMap(PayloadBuilder.java:14)
+	at tests.ViewUserTests.viewUserByInvalidIdTest(ViewUserTests.java:55)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+Caused by: java.lang.IllegalArgumentException: argument &quot;src&quot; is null
+	at com.fasterxml.jackson.databind.ObjectMapper._assertNotNull(ObjectMapper.java:4980)
+	at com.fasterxml.jackson.databind.ObjectMapper.readValue(ObjectMapper.java:3808)
+	at utils.PayloadBuilder.loadJsonAsMap(PayloadBuilder.java:12)
+	... 29 more
+... Removed 27 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Hotel_API_Suite-class-failed -->
+          <div class="suite-Hotel_API_Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">tests.UpdateUserTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="updateUserNumberTest_invalidUser">
+                  </a> <!-- updateUserNumberTest_invalidUser -->
+                  <span class="method-name">updateUserNumberTest_invalidUser</span>
+                  <div class="stack-trace">java.lang.AssertionError: 1 expectation failed.
+Response body doesn&apos;t match expectation.
+Expected: (&quot;[]&quot; or a string containing &quot;error&quot; or a string containing &quot;not found&quot;)
+  Actual: [{&quot;userId&quot;:10001,&quot;emailId&quot;:&quot;user1@test.com&quot;,&quot;aadhaarNumber&quot;:&quot;123400000011&quot;,&quot;firstName&quot;:&quot;Raj&quot;,&quot;lastName&quot;:&quot;Kumar&quot;,&quot;phoneNumber&quot;:&quot;1234567890&quot;,&quot;gender&quot;:&quot;Male&quot;},{&quot;userId&quot;:10002,&quot;emailId&quot;:&quot;user2@test.com&quot;,&quot;aadhaarNumber&quot;:&quot;123400000031&quot;,&quot;firstName&quot;:&quot;Rahul&quot;,&quot;lastName&quot;:&quot;Dravid&quot;,&quot;phoneNumber&quot;:&quot;2334567890&quot;,&quot;gender&quot;:&quot;Male&quot;},{&quot;userId&quot;:10003,&quot;emailId&quot;:&quot;user3@test.com&quot;,&quot;aadhaarNumber&quot;:&quot;123400000041&quot;,&quot;firstName&quot;:&quot;Preethi&quot;,&quot;lastName&quot;:&quot;S&quot;,&quot;phoneNumber&quot;:&quot;3234567890&quot;,&quot;gender&quot;:&quot;Female&quot;}]
+
+	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:108)
+	at org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCallConstructor(CallSiteArray.java:57)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:263)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:512)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:696)
+	at io.restassured.internal.ResponseSpecificationImpl.this$2$validateResponseIfRequired(ResponseSpecificationImpl.groovy)
+	at org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:198)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:62)
+	at org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCallCurrent(CallSiteArray.java:49)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:171)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
+	at io.restassured.internal.ResponseSpecificationImpl.body(ResponseSpecificationImpl.groovy:107)
+	at io.restassured.internal.ValidatableResponseOptionsImpl.body(ValidatableResponseOptionsImpl.java:238)
+	at tests.UpdateUserTest.updateUserNumberTest_invalidUser(UpdateUserTest.java:53)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 37 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Hotel_API_Suite-class-failed -->
+          <div class="suite-Hotel_API_Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">tests.DeleteUserTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="deleteUserByInvalidIdTest">
+                  </a> <!-- deleteUserByInvalidIdTest -->
+                  <span class="method-name">deleteUserByInvalidIdTest</span>
+                  <div class="stack-trace">java.lang.AssertionError: 1 expectation failed.
+Expected status code (&lt;404&gt; or &lt;400&gt; or &lt;204&gt;) but was &lt;200&gt;.
+
+	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:108)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:512)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:696)
+	at io.restassured.internal.ResponseSpecificationImpl.this$2$validateResponseIfRequired(ResponseSpecificationImpl.groovy)
+	at org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:198)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:62)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:135)
+	at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:84)
+	at tests.DeleteUserTest.deleteUserByInvalidIdTest(DeleteUserTest.java:42)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 37 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Hotel_API_Suite-class-failed -->
+          <div class="suite-Hotel_API_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">tests.AddUserTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="addUserTest">
+                  </a> <!-- addUserTest -->
+                  <span class="method-name">addUserTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Hotel_API_Suite-class-passed -->
+          <div class="suite-Hotel_API_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">tests.ViewUserTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="viewUserByGenderTest">
+                  </a> <!-- viewUserByGenderTest -->
+                  <span class="method-name">viewUserByGenderTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="viewUserByIdTest">
+                  </a> <!-- viewUserByIdTest -->
+                  <span class="method-name">viewUserByIdTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="viewUserListTest">
+                  </a> <!-- viewUserListTest -->
+                  <span class="method-name">viewUserListTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Hotel_API_Suite-class-passed -->
+          <div class="suite-Hotel_API_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">tests.UpdateUserTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="updateUserNumberTest_validUser">
+                  </a> <!-- updateUserNumberTest_validUser -->
+                  <span class="method-name">updateUserNumberTest_validUser</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Hotel_API_Suite-class-passed -->
+          <div class="suite-Hotel_API_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">tests.AuthTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="getAuthTokenTest">
+                  </a> <!-- getAuthTokenTest -->
+                  <span class="method-name">getAuthTokenTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Hotel_API_Suite-class-passed -->
+          <div class="suite-Hotel_API_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">tests.DeleteUserTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="deleteUserByIdTest">
+                  </a> <!-- deleteUserByIdTest -->
+                  <span class="method-name">deleteUserByIdTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Hotel_API_Suite-class-passed -->
+        </div> <!-- panel Hotel_API_Suite -->
+        <div panel-name="test-xml-Hotel_API_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">C:\Users\stepa\Dropbox\PC\Downloads\Sprint 4\Sprint 4\HotelApiRestAssured_Group6\HotelApiRestAssured_Group6\testng.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;Hotel API Suite&quot;&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;HotelAPI Tests&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;tests.AuthTests&quot;/&gt;
+      &lt;class name=&quot;tests.AddUserTest&quot;/&gt;
+      &lt;class name=&quot;tests.ViewUserTests&quot;/&gt;
+      &lt;class name=&quot;tests.UpdateUserTest&quot;/&gt;
+      &lt;class name=&quot;tests.DeleteUserTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- HotelAPI Tests --&gt;
+&lt;/suite&gt; &lt;!-- Hotel API Suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-Hotel_API_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for Hotel API Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">HotelAPI Tests (5 classes)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-Hotel_API_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for Hotel API Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-Hotel_API_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for Hotel API Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_Hotel_API_Suite');
+function tableData_Hotel_API_Suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(10);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'getAuthTokenTest')
+data.setCell(0, 2, 'tests.AuthTests')
+data.setCell(0, 3, 2397);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'addUserTest')
+data.setCell(1, 2, 'tests.AddUserTest')
+data.setCell(1, 3, 865);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'updateUserNumberTest_validUser')
+data.setCell(2, 2, 'tests.UpdateUserTest')
+data.setCell(2, 3, 247);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'deleteUserByIdTest')
+data.setCell(3, 2, 'tests.DeleteUserTest')
+data.setCell(3, 3, 196);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'viewUserByGenderTest')
+data.setCell(4, 2, 'tests.ViewUserTests')
+data.setCell(4, 3, 184);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'updateUserNumberTest_invalidUser')
+data.setCell(5, 2, 'tests.UpdateUserTest')
+data.setCell(5, 3, 172);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'deleteUserByInvalidIdTest')
+data.setCell(6, 2, 'tests.DeleteUserTest')
+data.setCell(6, 3, 165);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'viewUserByIdTest')
+data.setCell(7, 2, 'tests.ViewUserTests')
+data.setCell(7, 3, 163);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'viewUserListTest')
+data.setCell(8, 2, 'tests.ViewUserTests')
+data.setCell(8, 3, 159);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'viewUserByInvalidIdTest')
+data.setCell(9, 2, 'tests.ViewUserTests')
+data.setCell(9, 3, 7);
+window.suiteTableData['Hotel_API_Suite']= { tableData: data, tableDiv: 'times-div-Hotel_API_Suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 4 seconds</span>
+              <div id="times-div-Hotel_API_Suite">
+              </div> <!-- times-div-Hotel_API_Suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-Hotel_API_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for Hotel API Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-Hotel_API_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">8 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">tests.AddUserTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">afterSuite</span>
+                <br/>
+                <span class="ignored-method-name">beforeSuite</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">tests.ViewUserTests</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">afterSuite</span>
+                <br/>
+                <span class="ignored-method-name">beforeSuite</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">tests.UpdateUserTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">afterSuite</span>
+                <br/>
+                <span class="ignored-method-name">beforeSuite</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">tests.DeleteUserTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">afterSuite</span>
+                <br/>
+                <span class="ignored-method-name">beforeSuite</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-Hotel_API_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.AuthTests</div> <!-- chronological-class-name -->
+              <div class="configuration-suite before">
+                <span class="method-name">beforeSuite</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-suite before -->
+              <div class="configuration-method before">
+                <span class="method-name">beforeMethod(public void tests.AuthTests.getAuthTokenTest())</span>
+                <span class="method-start">571 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">getAuthTokenTest</span>
+                <span class="method-start">576 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">afterMethod([TestResult name=getAuthTokenTest status=SUCCESS method=AuthTests.getAuthTokenTest()[pri:0, instance...)</span>
+                <span class="method-start">2975 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.AddUserTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">beforeMethod(public void tests.AddUserTest.addUserTest())</span>
+                <span class="method-start">2976 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">addUserTest</span>
+                <span class="method-start">2977 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">afterMethod([TestResult name=addUserTest status=SUCCESS method=AddUserTest.addUserTest()[pri:0, instance:tests.A...)</span>
+                <span class="method-start">3843 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.ViewUserTests</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">beforeMethod(public void tests.ViewUserTests.viewUserByGenderTest())</span>
+                <span class="method-start">3845 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">viewUserByGenderTest</span>
+                <span class="method-start">3845 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">beforeMethod(public void tests.ViewUserTests.viewUserByIdTest())</span>
+                <span class="method-start">4030 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method after">
+                <span class="method-name">afterMethod([TestResult name=viewUserByGenderTest status=SUCCESS method=ViewUserTests.viewUserByGenderTest()[pri...)</span>
+                <span class="method-start">4030 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">viewUserByIdTest</span>
+                <span class="method-start">4031 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">afterMethod([TestResult name=viewUserByIdTest status=SUCCESS method=ViewUserTests.viewUserByIdTest()[pri:0, inst...)</span>
+                <span class="method-start">4195 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">beforeMethod(public void tests.ViewUserTests.viewUserByInvalidIdTest())</span>
+                <span class="method-start">4196 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">viewUserByInvalidIdTest</span>
+                <span class="method-start">4196 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">afterMethod([TestResult name=viewUserByInvalidIdTest status=FAILURE method=ViewUserTests.viewUserByInvalidIdTest...)</span>
+                <span class="method-start">4205 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">beforeMethod(public void tests.ViewUserTests.viewUserListTest())</span>
+                <span class="method-start">4206 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">viewUserListTest</span>
+                <span class="method-start">4207 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">afterMethod([TestResult name=viewUserListTest status=SUCCESS method=ViewUserTests.viewUserListTest()[pri:0, inst...)</span>
+                <span class="method-start">4367 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.UpdateUserTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">beforeMethod(public void tests.UpdateUserTest.updateUserNumberTest_invalidUser())</span>
+                <span class="method-start">4367 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">updateUserNumberTest_invalidUser</span>
+                <span class="method-start">4367 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">afterMethod([TestResult name=updateUserNumberTest_invalidUser status=FAILURE method=UpdateUserTest.updateUserNum...)</span>
+                <span class="method-start">4540 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">beforeMethod(public void tests.UpdateUserTest.updateUserNumberTest_validUser())</span>
+                <span class="method-start">4540 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">updateUserNumberTest_validUser</span>
+                <span class="method-start">4541 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">afterMethod([TestResult name=updateUserNumberTest_validUser status=SUCCESS method=UpdateUserTest.updateUserNumbe...)</span>
+                <span class="method-start">4789 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.DeleteUserTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">beforeMethod(public void tests.DeleteUserTest.deleteUserByIdTest())</span>
+                <span class="method-start">4791 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">deleteUserByIdTest</span>
+                <span class="method-start">4793 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">afterMethod([TestResult name=deleteUserByIdTest status=SUCCESS method=DeleteUserTest.deleteUserByIdTest()[pri:0,...)</span>
+                <span class="method-start">4989 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">beforeMethod(public void tests.DeleteUserTest.deleteUserByInvalidIdTest())</span>
+                <span class="method-start">4990 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">deleteUserByInvalidIdTest</span>
+                <span class="method-start">4990 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">afterMethod([TestResult name=deleteUserByInvalidIdTest status=FAILURE method=DeleteUserTest.deleteUserByInvalidI...)</span>
+                <span class="method-start">5157 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.AuthTests</div> <!-- chronological-class-name -->
+              <div class="configuration-suite after">
+                <span class="method-name">afterSuite</span>
+                <span class="method-start">5208 ms</span>
+              </div> <!-- configuration-suite after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>

@@ -1,0 +1,11 @@
+<suite name="Hotel API Suite" verbose="1" >
+  <test name="HotelAPI Tests">
+    <classes>
+      <class name="tests.AuthTests"/>
+      <class name="tests.AddUserTest"/>
+      <class name="tests.ViewUserTests"/>
+      <class name="tests.UpdateUserTest"/>
+      <class name="tests.DeleteUserTest"/>
+    </classes>
+  </test>
+</suite>
